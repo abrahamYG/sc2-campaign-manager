@@ -113,7 +113,7 @@ export default class Config {
 			MAC:"-a {map} \"sc2switcher\"",
 			LINUX:"-run {map} -reloadcheck"
 		};
-		const params = Config.configFileExists()&&Config.loadFromDisk().params? (Config.loadFromDisk().params):defaultParams[currentPlatform];
+		const params = Config.configFileExists()&&Config.loadFromDisk().runParams? (Config.loadFromDisk().runParams):defaultParams[currentPlatform];
 		return params.split(" ");
 	}
 	
